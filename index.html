@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FreeFlix</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: #0f172a;
+            color: #fff;
+        }
+
+        /* HEADER */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 40px;
+            background: #020617;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: 700;
+            color: #pink;
+        }
+
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #cbd5f5;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: pink;
+        }
+
+        /* CONTAINER */
+        .container {
+            padding: 30px;
+        }
+
+        h2 {
+            margin: 25px 0 15px;
+            color: pink;
+        }
+
+        /* MOVIE GRID */
+        .row {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+        }
+
+        .movie-card {
+            text-decoration: none;
+            color: white;
+            background: #1e293b;
+            border-radius: 10px;
+            overflow: hidden;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .movie-card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 20px rgba(244, 63, 94, 0.4);
+        }
+
+        .movie-card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+
+        .movie-title {
+            padding: 10px;
+            text-align: center;
+            font-size: 14px;
+        }
+
+        /* SCROLL EFFECT */
+        ::-webkit-scrollbar {
+            height: 6px;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #f43f5e;
+            border-radius: 10px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Freeflix</div>
+    <nav>
+       
+</header>
+
+<div class="container">
+
+    <h2> Trending Now</h2>
+    <div class="row">
+        <a href="https://youtu.be/vqsbOqiiaK8?si=bnPPYCFUuXDa-VE0" target="_blank" class="movie-card">
+            <img src="The gifted.jpg">
+            <div class="movie-title">The Gifted</div>
+        </a>
+
+        <a href="https://youtu.be/CVYsmIbPBVM?si=Uc2dHa_eXXIA9l2b" target="_blank" class="movie-card">
+            <img src="Three words.jpg">
+            <div class="movie-title">Three words to forever</div>
+        </a>
+
+        <a href="https://youtu.be/3_BtFPbABl4?si=MkBYL6jDKmdfBLoh" target="_blank" class="movie-card">
+            <img src="Diary.jpg">
+            <div class="movie-title">Diary ng pangit</div>
+        </a>
+
+        <a href="https://youtu.be/MsSqeUO60fU?si=qlHGHtbuw0sItLCL" target="_blank" class="movie-card">
+            <img src="Bloody.jpg">
+            <div class="movie-title">Bloody Crayons</div>
+
+ </div>
+   </body>
+</html>
